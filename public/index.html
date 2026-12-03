@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>Schedule Manager</h1>
+        <p>Managing your schedule since installed.</p>
+    </header>
+    <aside>
+        <h2>Side menu</h2>
+        <details class="future_events_dropdown" open>
+            <summary>Future events</summary>
+            <ul class="future_events_list">
+                <li>
+                    <article class="event_card">
+                        <h3>Frequência de Sistemas Operativos</h3>
+                        <p>
+                            Start: <time datetime="2026-12-18T09:00">2026-12-18 09:00</time>
+                        </p>
+                        <p>
+                            End: <time datetime="2026-12-18T12:00">2026-12-18 12:00</time>
+                        </p>
+                        <form action="" method="get">
+                            <input type="hidden" name="event_id" value="1">
+                            <button type="submit">Edit</button>
+                        </form>
+                        <form action="" method="post">
+                            <input type="hidden" name="event_id" value="1">
+                            <button type="submit">Remove</button>
+                        </form>
+                    </article>
+                </li>
+                <li>
+                    <article class="event_card">
+                        <h3>Frequência de Sistemas Operativos</h3>
+                        <p>
+                            Start: <time datetime="2026-12-18T09:00">2026-12-18 09:00</time>
+                        </p>
+                        <p>
+                            End: <time datetime="2026-12-18T12:00">2026-12-18 12:00</time>
+                        </p>
+                        <form action="" method="get">
+                            <input type="hidden" name="event_id" value="1">
+                            <button type="submit">Edit</button>
+                        </form>
+                        <form action="" method="post">
+                            <input type="hidden" name="event_id" value="1">
+                            <button type="submit">Remove</button>
+                        </form>
+                    </article>
+                </li>
+                <li>
+                    <article class="event_card">
+                        <h3>Frequência de Sistemas Operativos</h3>
+                        <p>
+                            Start: <time datetime="2026-12-18T09:00">2026-12-18 09:00</time>
+                        </p>
+                        <p>
+                            End: <time datetime="2026-12-18T12:00">2026-12-18 12:00</time>
+                        </p>
+                        <form action="" method="get">
+                            <input type="hidden" name="event_id" value="1">
+                            <button type="submit">Edit</button>
+                        </form>
+                        <form action="" method="post">
+                            <input type="hidden" name="event_id" value="1">
+                            <button type="submit">Remove</button>
+                        </form>
+                    </article>
+                </li>
+            </ul>
+        </details>
+        <details class="events_form">
+            <summary>Events Form</summary>
+            <form action="" method="post">
+                <h3>Create a new event</h3>
+                <div class="form_group">
+                    <label for="event_name">Name</label>
+                    <input type="text" id="event_name" name="event_name" required>
+                </div>
+                <div class="form_group">
+                    <label for="event_description">Description</label>
+                    <textarea
+                        id="event_description"
+                        name="event_description"
+                    ></textarea>
+                </div>
+                <div class="form_group">
+                    <label for="event_start">Start</label>
+                    <input type="datetime-local" id="event_start" name="event_start" required>
+                </div>
+                <div class="form_group">
+                    <label for="event_end">End</label>
+                    <input type="datetime-local" id="event_end" name="event_end" required>
+                </div>
+                <button type="submit">Add</button>
+                <button type="reset">Reset</button>
+            </form>
+        </details>
+    </aside>
+    <main>
+    </main>
+    <footer>
+        <p>
+            &copy; 2026 Schedule Manager
+        </p>
+
+        <nav>
+            <ul>
+                <li><a href="/about">About</a></li>
+                <li><a href="/privacy">Privacy</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <p>Version 1.0.0</p>
+    </footer>
+</body>
+</html>

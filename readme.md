@@ -3,4 +3,5 @@ Website made to manager your schedule, you can add events and group them with ca
 
 ## Setup and run
 ```
+$ node server.js
 ```
