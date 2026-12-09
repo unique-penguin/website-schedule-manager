@@ -14,6 +14,6 @@ Website made to manager your schedule, you can add events and group them with ca
 ### Event database structure
 For the database to be used by multiple systems I feel the need to standardaze how event's are stored and I feel like this is the base, event's need an name, a begining and an end. I thought about storing duration instead of end, but it feels easier to store the end than the duration.
 - event
-    - string name
+    - char[] name
     - uint64 start_time (unix_time)
     - uint64 end_time (unix_time)
